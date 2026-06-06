@@ -6,6 +6,26 @@ This repository is part of the Coregentis MPLP / Cognitive OS / SoloCrew / Valid
 
 The MPLP official website owns public protocol-facing documentation, metadata, canonical URLs, JSON-LD, and publication surfaces for MPLP. It is a protocol reference and evaluation entry surface that must stay protocol-first, governance-first, and vendor-neutral. It is not a product marketing, SaaS sales, certification, official-standard, regulator-approval, legal-compliance proof, or vendor-ranking surface. Visible copy, metadata, and JSON-LD must stay consistent.
 
+## Coregentis Workspace Authority
+
+The Coregentis canonical workspace root is
+`/Users/jasonwang/Documents/AI_Dev/Coregentis`.
+
+This repository is the MPLP website surface. It must not be treated as MPLP
+protocol truth, package truth, release truth, or package publication root.
+MPLP-Protocol-Dev is protocol/package/release Dev truth:
+`/Users/jasonwang/Documents/AI_Dev/Coregentis/MPLP-Protocol-Dev`.
+
+V1.0_release is frozen as migration/evidence source. Do not treat
+V1.0_release as global MPLP SOT.
+V1.0_release is frozen as migration/evidence source; do not treat V1.0_release as global MPLP SOT.
+
+Package/source recovery belongs to MPLP-Protocol-Dev. Cross-repo sync requires
+an explicit migration, backport, or projection goal.
+
+Future Dev-side goals remain `DEV-HARNESS-BACKPORT-01` and
+`PACKAGE-DEV-TRUTH-SOURCE-RECOVERY-PLAN-01`; this repo grants no publish, no upload, no tag, no seal, and no merge authorization.
+
 ## Repo Truth First
 
 Before implementation, inspect repository truth:
